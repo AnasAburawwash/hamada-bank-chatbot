@@ -13,7 +13,8 @@ try:
 except Exception:
     OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY", "")
     
-LLM_MODEL_NAME = os.environ.get("LLM_MODEL_NAME", "qwen/qwen-2.5-7b-instruct")
+LLM_MODEL_NAME = os.environ.get("LLM_MODEL_NAME", "qwen/qwen3-30b-a3b-instruct-2507")
+#LLM_MODEL_NAME = os.environ.get("LLM_MODEL_NAME", "qwen/qwen-2.5-7b-instruct")
 LLM_MAX_NEW_TOKENS = 150
 LLM_TEMPERATURE = 0.7
 LLM_TIMEOUT_SECONDS = 30
